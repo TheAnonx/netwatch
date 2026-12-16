@@ -1,5 +1,7 @@
 # NetWatch
 
+[English](README.en.md) · **Português**
+
 **Monitore a atividade de rede do seu computador Linux em tempo real, diretamente no navegador.**
 
 O NetWatch é um painel local para investigar **quais processos usam a rede, com quais endereços e portas se comunicam e quais sockets estão abertos**. Ele reúne taxas de transferência, histórico recente e uma tabela pesquisável em uma única interface.
@@ -59,13 +61,7 @@ Instalação de dependências por distribuição, permissões e diagnóstico: **
 
 ### 2. Abrir a prévia pelo GitHub Pages
 
-Depois que o mantenedor publicar o site, a prévia estará em um endereço como:
-
-```text
-https://theanonx.github.io/netwatch/
-```
-
-Esse endereço é **ilustrativo até a publicação**. Você pode explorar os gráficos, filtros e o inspetor sem instalar nada: todos os dados são simulados e identificados como tal.
+A prévia está publicada em **[theanonx.github.io/netwatch](https://theanonx.github.io/netwatch/)**. Você pode explorar os gráficos, filtros e o inspetor sem instalar nada: todos os dados são simulados e identificados como tal.
 
 ### 3. Conectar a página à sua própria máquina
 
